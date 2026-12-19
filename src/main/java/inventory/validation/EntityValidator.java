@@ -1,7 +1,7 @@
-package inventory.validation;
+package edu.bim2005.inventory.validation;
 
-import inventory.annotation.NotBlank;
-import inventory.annotation.Range;
+import edu.bim2005.inventory.annotation.NotBlank;
+import edu.bim2005.inventory.annotation.Range;
 
 import java.lang.reflect.RecordComponent;
 import java.util.ArrayList;

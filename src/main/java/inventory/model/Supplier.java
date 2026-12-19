@@ -1,6 +1,6 @@
-package inventory.model;
+package edu.bim2005.inventory.model;
 
-import inventory.annotation.NotBlank;
+import edu.bim2005.inventory.annotation.NotBlank;
 
 /**
  * Represents a clothing supplier (e.g., textile manufacturer or wholesaler).

@@ -1,7 +1,7 @@
-package inventory.service;
+package edu.bim2005.inventory.service;
 
-import inventory.model.Product;
-import inventory.model.StockMovement;
+import edu.bim2005.inventory.model.Product;
+import edu.bim2005.inventory.model.StockMovement;
 
 import java.util.Optional;
 

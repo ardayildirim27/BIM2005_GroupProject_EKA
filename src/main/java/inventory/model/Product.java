@@ -1,7 +1,7 @@
-package inventory.model;
+package edu.bim2005.inventory.model;
 
-import inventory.annotation.NotBlank;
-import inventory.annotation.Range;
+import edu.bim2005.inventory.annotation.NotBlank;
+import edu.bim2005.inventory.annotation.Range;
 
 /**
  * Represents a clothing item in the store inventory.

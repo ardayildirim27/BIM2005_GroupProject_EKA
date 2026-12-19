@@ -1,4 +1,4 @@
-package inventory.annotation;
+package edu.bim2005.inventory.annotation;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

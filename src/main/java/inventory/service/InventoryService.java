@@ -1,13 +1,13 @@
-package inventory.service;
+package edu.bim2005.inventory.service;
 
-import inventory.model.MovementType;
-import inventory.model.Product;
-import inventory.model.StockMovement;
-import inventory.model.Supplier;
-import inventory.repo.ProductRepository;
-import inventory.repo.StockMovementRepository;
-import inventory.repo.SupplierRepository;
-import inventory.validation.EntityValidator;
+import edu.bim2005.inventory.model.MovementType;
+import edu.bim2005.inventory.model.Product;
+import edu.bim2005.inventory.model.StockMovement;
+import edu.bim2005.inventory.model.Supplier;
+import edu.bim2005.inventory.repository.ProductRepository;
+import edu.bim2005.inventory.repository.StockMovementRepository;
+import edu.bim2005.inventory.repository.SupplierRepository;
+import edu.bim2005.inventory.validation.EntityValidator;
 
 import java.time.LocalDateTime;
 import java.util.ArrayDeque;
