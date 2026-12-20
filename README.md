@@ -148,7 +148,7 @@ Data saved. Goodbye!
 - **Generics:** `Repository<T, ID>` interface and `CsvRepository<T, ID>` base class
 - **Annotations:** `@Override` throughout, `@Command` (reflection-based command registration), `@NotBlank` & `@Range` (reflection-based `EntityValidator`)
 - **Functional programming:** Lambdas, method references, `Comparator.comparing`, `Optional`
-- **Testing:** 21 JUnit 5 tests (`InventoryServiceTest`, `ReportAndPersistenceTest`, `CliAndValidationTest`) including failure cases and concurrency
+- **Testing:** 22 JUnit 5 tests (`InventoryServiceTest`, `ReportAndPersistenceTest`, `CliAndValidationTest`) including failure cases and concurrency
 - **Streams:** 4 reports built with Streams API (`low-stock`, `valuation`, `top-moved`, `suppliers`)
 - **Concurrency:** `AutoSaveScheduler` using `ScheduledExecutorService` with clean shutdown & JVM shutdown hook
 - **Atomic variables:** `AtomicLong` ID sequences, `AtomicBoolean` dirty/running flags, `ConcurrentHashMap`
