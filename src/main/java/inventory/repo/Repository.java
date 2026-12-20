@@ -1,16 +1,28 @@
-package inventory.repo;
+package edu.bim2005.inventory.repository;
 
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Generic CRUD repository abstraction.
+ *
+ * @param <T>  entity type
+ * @param <ID> identifier type
+ */
 public interface Repository<T, ID> {
-    /** Adds the item, or replaces the one with the same id. */
-    T save(T item);
+    T save(T entity);
 
     Optional<T> findById(ID id);
 
     List<T> findAll();
 
-    /** Returns false if there was nothing to delete. */
     boolean deleteById(ID id);
+
+    boolean existsById(ID id);
+
+    long count();
+
+    void saveAll();
+
+    void loadAll();
 }
